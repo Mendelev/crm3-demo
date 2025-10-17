@@ -18,7 +18,7 @@ COPY poetry.lock pyproject.toml /app/
 
 # Install dependencies
 RUN poetry config virtualenvs.create false && \
-    poetry install --no-root --no-dev
+    poetry install --no-root --without dev
 
 # Copy the rest of the application code
 COPY . /app
