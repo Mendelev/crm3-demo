@@ -1,0 +1,28 @@
+[tool.poetry]
+name = "crm3-accounts"
+version = "0.1.0"
+description = "A simple CRM API for managing accounts."
+authors = ["Jules <jules@example.com>"]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+fastapi = "^0.104.1"
+uvicorn = {extras = ["standard"], version = "^0.24.0"}
+sqlmodel = "^0.0.12"
+alembic = "^1.12.1"
+psycopg2-binary = "^2.9.9"
+asyncpg = "^0.28.0"
+pydantic-settings = "^2.1.0"
+slowapi = "^0.1.8"
+tenacity = "^8.2.3"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^7.4.3"
+pytest-asyncio = "^0.21.1"
+httpx = "0.23.3"
+aiosqlite = "^0.19.0"
+faker = "^20.1.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
